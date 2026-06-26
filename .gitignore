@@ -1,0 +1,26 @@
+# === Derleme ciktilari (yeniden uretilebilir; eski sirlari gomulu tasiyabilir) ===
+build/
+dist/
+__pycache__/
+python/
+**/__pycache__/
+*.pyc
+*.spec
+*.spec~
+
+# === Sanal ortamlar / bundle edilmis kutuphaneler (cok buyuk, repoya girmemeli) ===
+build_venv312/
+runtime/
+content-engine/pipeline/.venv/
+*.rar
+
+# === Sirlar / yerel kimlik bilgileri (ASLA publik repoya) ===
+.wrangler/
+.env
+.env.*
+
+# === Yerel arac / IDE ayarlari ===
+.claude/
+**/.claude/
+*.log
+*.log.err
